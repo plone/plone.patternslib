@@ -12,7 +12,7 @@ long_description = "\n\n".join(
 
 setup(
     name="plone.patternslib",
-    version="9.12.0-alpha.4.dev0",
+    version="9.12.0a4",
     description="An add-on to make Patternslib available to Plone.",
     long_description=long_description,
     long_description_content_type="text/markdown",
