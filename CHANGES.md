@@ -2,6 +2,13 @@
 
 <!-- towncrier release notes start -->
 
+## 9.12.0a5 (2026-12-01)
+
+
+### New features
+
+- Update Patternslib to 9.12.0-alpha.5. 
+
 ## 9.12.0a4 (2026-11-30)
 
 
